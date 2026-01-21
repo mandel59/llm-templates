@@ -1,0 +1,31 @@
+{
+  "name": "@mandel59/llm-templates",
+  "version": "0.1.0",
+  "type": "module",
+  "files": [
+    "bin",
+    "data",
+    "templates",
+    "utils",
+    "llm-templates.ts",
+    "README.md",
+    "tsconfig.json"
+  ],
+  "bin": {
+    "llm-templates": "./bin/llm-templates.js"
+  },
+  "scripts": {
+    "format": "prettier -w ."
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@commander-js/extra-typings": "^14.0.0",
+    "commander": "^14.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.9",
+    "prettier": "^3.8.0"
+  }
+}
